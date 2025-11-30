@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nissi Pintura y Refacciones - Servicios y Garantía</title>
+    <meta property="og:title" content="Nissi Pintura y Refacciones - Obras Garantizadas">
+    <meta property="og:description" content="Servicios profesionales de refacción y pintura. ¡Todos nuestros trabajos tienen 1 año de garantía!">
+    <meta property="og:image" content="https://es.pinterest.com/ideas/logo-para-emprendimiento/897287406558/">
+    <meta property="og:url" content="https://www.google.com/travel/hotels?hl=es-419">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <style>
+        /* Estilos Globales: Fondo Negro y Texto Dorado */
+        body {
+            background-color: black;
+            color: #d4af37; /* Dorado/Cobre */
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 0 10px;
+        }
+        h1, h2, h3 {
+            color: #d4af37;
+            text-transform: uppercase;
+        }
+        /* Tarjeta de Destacado */
+        .card {
+            background-color: #1a1a1a; /* Negro un poco más claro para contraste */
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 2px solid #d4af37;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); /* Sombra dorada */
+        }
+        /* Botón de Contacto (como el de WhatsApp) */
+        .btn-contact {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #d4af37;
+            color: black;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+        .btn-contact:hover {
+            background-color: #f0e68c; /* Dorado más claro al pasar el mouse */
+        }
+        .service-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 20px;
+        }
+        .service-list li {
+            background-color: #111;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-left: 5px solid #d4af37;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Nissi Pintura y Refacciones 🔨</h1>
+        <p style='font-size:18px;'>Transformamos sus espacios con **profesionalismo** y **garantía**.</p>
+
+        <div class="card">
+            <h2>🥇 Garantía de 1 Año en Todos los Trabajos</h2>
+            <p style='font-size:16px;'>En **Nissi** confiamos en la calidad de nuestra mano de obra. Por eso, le ofrecemos una **garantía completa de 12 meses** en cualquier proyecto realizado.</p>
+            <p style='font-weight:bold;'>Su tranquilidad es nuestra prioridad.</p>
+        </div>
+
+        <h3>🛠️ Nuestros Servicios Especializados</h3>
+        <p>Contamos con un profesional especializado en cada rubro para brindarle la mejor solución:</p>
+        <ul class="service-list">
+            <li>Pintura, Revoques y Revestimientos</li>
+            <li>Colocación de Cerámicos, Porcelanatos y Pisos Flotantes Vinílicos</li>
+            <li>Construcción de Paredes, Mampostería, Encadenados y Dinteles</li>
+            <li>Durlock, Drywall y Cielorrasos</li>
+            <li>Impermeabilización y Cubierta de Chapa</li>
+            <li>Instalaciones: Sanitaria, Eléctrica y de Gas</li>
+            <li>Carpintería, Pisos y Zócalos</li>
+            <li>Veredas y Cercos Perimetrales</li>
+        </ul>
+
+        <p style='margin-top:40px; font-size:18px;'>¿Listo para comenzar su proyecto?</p>
+        <a href="https://wa.me/5491168534529?text=Hola%20Nissi,%20quisiera%20solicitar%20un%20presupuesto%20gratuito." class="btn-contact" target="_blank">
+            📲 Solicite su Presupuesto sin Cargo
+        </a>
+
+        <p style='margin-top:30px; font-size:14px;'>Trabajando con pasión y dedicación en cada detalle.</p>
+
+    </div>
+</body>
+</html>
